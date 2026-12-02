@@ -1,0 +1,51 @@
+[
+  {
+    "target": "images/gallery/2026-shabbos-in-the-shtetl-nov-video.mp4",
+    "chunks": [
+      "_assemble_chunks/f01/part_000",
+      "_assemble_chunks/f01/part_001",
+      "_assemble_chunks/f01/part_002",
+      "_assemble_chunks/f01/part_003"
+    ],
+    "sha256": "41c28d4be86c2eb4dcfdd3544da3416ebcee30577f201520ab4a6d131981735a",
+    "bytes": 5313130
+  },
+  {
+    "target": "images/giyores-wedding-nov2026/rabbis-chosson-dance.mp4",
+    "chunks": [
+      "_assemble_chunks/f02/part_000",
+      "_assemble_chunks/f02/part_001"
+    ],
+    "sha256": "d6e6cf7f032c63261cd90c8e5e805f5d69c711f049514bf5a22e17832145f341",
+    "bytes": 1708817
+  },
+  {
+    "target": "images/giyores-wedding-nov2026/simcha-music-dancing.mp4",
+    "chunks": [
+      "_assemble_chunks/f03/part_000",
+      "_assemble_chunks/f03/part_001",
+      "_assemble_chunks/f03/part_002"
+    ],
+    "sha256": "9b4fb043d17110f8079dc8c585326ef0af0bc46b1034731180c4ffff4fe23aaf",
+    "bytes": 3961703
+  },
+  {
+    "target": "images/new-city-mezuzah-party/guitar-and-singing.mp4",
+    "chunks": [
+      "_assemble_chunks/f04/part_000",
+      "_assemble_chunks/f04/part_001",
+      "_assemble_chunks/f04/part_002"
+    ],
+    "sha256": "3c81ec2daaeeffdd343a76fafcb7c774e0faf88ca379eee4d915ba3f923f9f8e",
+    "bytes": 3821074
+  },
+  {
+    "target": "images/new-city-mezuzah-party/hanging-the-mezuzah.mp4",
+    "chunks": [
+      "_assemble_chunks/f05/part_000",
+      "_assemble_chunks/f05/part_001"
+    ],
+    "sha256": "40f4d1ad91e9ebb44775e05420cb6965fda49cb7f5bad3a62478fa5a761c8429",
+    "bytes": 2142794
+  }
+]

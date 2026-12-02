@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page Not Found — The Traveling Chassidim</title>
+  <script>
+    (function () {
+      var p = window.location.pathname.toLowerCase();
+      if (p.indexOf('/post/') === 0 || p.indexOf('/blog/categories/') === 0) {
+        window.location.replace('/blog');
+      } else if (p.indexOf('/service-page/') === 0 || p.indexOf('/booking-calendar/') === 0) {
+        window.location.replace('/book-online');
+      }
+    })();
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body style="padding:4rem 1.5rem;text-align:center;font-family:system-ui,sans-serif;">
+  <h1>Page Not Found</h1>
+  <p>We couldn't find that page. Visit <a href="/">The Traveling Chassidim home page</a>.</p>
+</body>
+</html>

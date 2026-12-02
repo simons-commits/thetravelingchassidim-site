@@ -1,0 +1,16 @@
+# Old Wix URLs
+/post/of-misconceptions-and-matzah-balls   /blog-of-misconceptions-and-matzah-balls   301
+/post/the-pearlmans   /blog-the-pearlmans   301
+/post/*   /blog   301
+/blog/categories/*   /blog   301
+/about-us   /about   301
+/about-1   /about   301
+/events-1   /events   301
+/news-press   /news   301
+/book-a-shabbaton   /book-online   301
+/service-page/*   /book-online   301
+/booking-calendar/*   /book-online   301
+/contact-us   /contact   301
+/donation   /donate   301
+/programs-1   /programs   301
+/videos-1   /videos   301
