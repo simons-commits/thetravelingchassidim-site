@@ -1372,6 +1372,9 @@ a:focus-visible, button:focus-visible {
   background: #231715;
   object-fit: cover;
 }
+.event-video-card--portrait video {
+  object-fit: contain;
+}
 .event-video-card video:focus-visible {
   outline: 3px solid var(--maroon-dark);
   outline-offset: 2px;
