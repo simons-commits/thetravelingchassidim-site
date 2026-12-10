@@ -1,572 +1,430 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<!-- Google tag (GTM-N8Q625CV) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N8Q625CV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Ways to Give — The Traveling Chassidim</title>
-<meta name="description" content="Support The Traveling Chassidim (501(c)(3), EIN 83-2235036) via Zeffy, Matbia, The OJC Fund, Pledger, Zelle, or Check.">
-<meta property="og:title" content="Ways to Give — The Traveling Chassidim">
-<meta property="og:description" content="Give fee-free via Zeffy, Matbia, OJC Fund, Pledger, Zelle, or Check. 501(c)(3) Nonprofit · EIN 83-2235036.">
+<title>Support The Traveling Chassidim</title>
+<meta name="description" content="Give to The Traveling Chassidim (501(c)(3), EIN 83-2235036) via Zeffy, Matbia, OJC Fund, Pledger, Zelle, or Check.">
+<meta property="og:title" content="Support The Traveling Chassidim">
+<meta property="og:description" content="Give to The Traveling Chassidim (501(c)(3), EIN 83-2235036) via Zeffy, Matbia, OJC Fund, Pledger, Zelle, or Check.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://thetravelingchassidim.com/give/">
 <meta property="og:image" content="https://thetravelingchassidim.com/images/site/a8004f_825e96394f1248d3a7f7010e8624063a.png">
 <link rel="canonical" href="https://thetravelingchassidim.com/give/">
-<link rel="stylesheet" href="../styles.css">
+<link rel="icon" type="image/png" href="../images/site/a8004f_825e96394f1248d3a7f7010e8624063a.png">
 <style>
-  .give-hero {
-    background: linear-gradient(135deg, #5c1620 0%, #7a1f2b 58%, #8f2634 100%);
+  :root {
+    --primary: #7a1f2b;
+    --primary-dark: #54131c;
+    --accent: #c9972e;
+    --bg: #faf5ed;
+    --ink: #1f1b18;
+    --muted: #645a52;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-band {
+    background: linear-gradient(155deg, var(--primary-dark) 0%, var(--primary) 100%);
     color: #fff;
-    padding: 46px 0 42px;
+    padding: 32px 18px 46px;
     text-align: center;
   }
-  .give-hero .eyebrow {
+  .top-inner {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+  .logo-badge {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 14px;
+    background: #fff;
+    border-radius: 18px;
+    padding: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  }
+  .logo-badge img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+    display: block;
+  }
+  .eyebrow {
     display: inline-block;
-    font-size: 0.78rem;
+    font-size: 0.72rem;
     font-weight: 700;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: #f3d285;
-    background: rgba(255,255,255,0.1);
-    border: 1px solid rgba(243,210,133,0.35);
-    padding: 5px 14px;
+    color: #f6dc99;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(246,220,153,0.35);
+    padding: 4px 12px;
     border-radius: 999px;
-    margin: 0 0 14px;
+    margin-bottom: 10px;
   }
-  .give-hero h1 {
-    margin: 0 0 10px;
-    font-size: clamp(1.85rem, 4vw, 2.65rem);
-    line-height: 1.15;
+  h1 {
+    margin: 0 0 8px;
+    font-size: 1.65rem;
+    line-height: 1.18;
     letter-spacing: -0.02em;
     color: #fff;
   }
-  .give-hero .lead {
-    max-width: 640px;
-    margin: 0 auto 22px;
-    font-size: 1.03rem;
-    color: rgba(255,255,255,0.92);
+  .tagline {
+    margin: 0 auto 16px;
+    font-size: 0.94rem;
+    color: rgba(255,255,255,0.9);
+    max-width: 440px;
   }
-  .ein-strip {
+  .ein-bar {
     display: inline-flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 10px 16px;
-    background: rgba(255,255,255,0.12);
-    border: 1px solid rgba(255,255,255,0.22);
+    gap: 8px 10px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.24);
     border-radius: 12px;
-    padding: 10px 18px;
-    font-size: 0.92rem;
-    color: #fff;
+    padding: 8px 14px;
+    font-size: 0.84rem;
   }
-  .ein-strip strong { color: #f7df9d; font-weight: 700; }
-  .copy-pill {
-    display: inline-flex;
-    align-items: center;
-    gap: 5px;
-    background: #fff;
-    color: #5c1620;
-    border: 1px solid #e7d7c1;
-    border-radius: 8px;
-    padding: 4px 10px;
-    font-size: 0.8rem;
-    font-weight: 700;
-    cursor: pointer;
-    transition: transform .12s ease, background .15s ease;
-    font-family: inherit;
-  }
-  .copy-pill:hover { background: #fdf4e3; transform: translateY(-1px); }
-  .copy-pill.copied { background: #1e6b43; color: #fff; border-color: #1e6b43; }
+  .ein-bar strong { color: #fae2a3; }
 
-  .give-section { padding: 42px 0 28px; }
-  .give-section-head {
-    text-align: center;
-    max-width: 660px;
-    margin: 0 auto 28px;
+  .stack-wrap {
+    max-width: 540px;
+    margin: -24px auto 0;
+    padding: 0 14px 40px;
   }
-  .give-section-head h2 {
-    margin: 0 0 8px;
-    font-size: 1.65rem;
-    color: var(--maroon-dark);
-  }
-  .give-section-head p {
-    margin: 0;
-    color: var(--muted);
-    font-size: 0.98rem;
-  }
-
-  .give-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 20px;
-  }
-  @media (max-width: 760px) {
-    .give-grid { grid-template-columns: 1fr; }
-  }
-
-  .give-card {
-    background: #fff;
-    border: 1px solid #eadcc9;
-    border-radius: 16px;
-    padding: 24px 24px 22px;
-    box-shadow: 0 6px 22px rgba(42, 31, 26, 0.05);
+  .stack {
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
-    position: relative;
+    gap: 14px;
   }
-  .give-card.featured {
-    border: 2px solid var(--gold);
-    box-shadow: 0 10px 28px rgba(122, 31, 43, 0.08);
+  .card {
+    background: #fff;
+    border: 1px solid #e7dfd3;
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 6px 20px rgba(25, 20, 16, 0.06);
   }
-  .card-top {
+  .card.featured {
+    border: 2px solid var(--accent);
+    box-shadow: 0 10px 26px rgba(25, 20, 16, 0.1);
+  }
+  .card-head {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 12px;
-    margin-bottom: 12px;
+    gap: 10px;
+    margin-bottom: 10px;
   }
-  .card-title-wrap {
+  .card-left {
     display: flex;
     align-items: center;
-    gap: 12px;
+    gap: 11px;
   }
-  .card-icon {
-    width: 44px;
-    height: 44px;
+  .icon {
+    width: 40px;
+    height: 40px;
     border-radius: 11px;
     display: flex;
     align-items: center;
     justify-content: center;
     font-weight: 800;
-    font-size: 1.05rem;
-    letter-spacing: -0.02em;
+    font-size: 0.92rem;
     flex-shrink: 0;
   }
-  .icon-zeffy { background: #ede9fe; color: #5b21b6; }
-  .icon-matbia { background: #e0f2fe; color: #075985; }
-  .icon-ojc { background: #fef3c7; color: #92400e; }
-  .icon-pledger { background: #dcfce7; color: #166534; }
-  .give-card h3 {
+  .card h2 {
     margin: 0;
-    font-size: 1.25rem;
-    color: var(--ink);
+    font-size: 1.08rem;
     line-height: 1.2;
+    color: var(--ink);
   }
-  .give-card .sub {
+  .card-sub {
     margin: 2px 0 0;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
     color: var(--muted);
   }
   .badge {
-    font-size: 0.72rem;
+    font-size: 0.68rem;
     font-weight: 700;
     text-transform: uppercase;
-    letter-spacing: 0.06em;
-    padding: 4px 9px;
+    letter-spacing: 0.05em;
+    padding: 3px 8px;
     border-radius: 999px;
     white-space: nowrap;
   }
-  .badge-gold { background: #fdf3dc; color: #8c5c00; border: 1px solid #efd395; }
-  .badge-soft { background: #f6efe6; color: #6b5344; border: 1px solid #e6d7c5; }
+  .badge-gold { background: #fdf3da; color: #875900; border: 1px solid #ecd08b; }
+  .badge-soft { background: #f5f0e8; color: #64584e; border: 1px solid #e5dacb; }
 
   .card-desc {
-    margin: 0 0 14px;
-    font-size: 0.94rem;
-    color: #463a33;
+    margin: 0 0 12px;
+    font-size: 0.88rem;
+    color: #463e38;
   }
-  .detail-box {
-    background: #fbf7f1;
-    border: 1px solid #efe4d6;
+  .details {
+    background: #faf6f0;
+    border: 1px solid #ede4d8;
     border-radius: 10px;
-    padding: 10px 12px;
-    margin-bottom: 16px;
-    font-size: 0.86rem;
-    color: var(--ink);
+    padding: 8px 11px;
+    margin-bottom: 12px;
     display: flex;
     flex-direction: column;
     gap: 6px;
   }
-  .detail-row {
+  .d-row {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 8px;
-    flex-wrap: wrap;
+    font-size: 0.82rem;
   }
-  .detail-label { color: var(--muted); font-weight: 500; }
-  .detail-val { font-weight: 700; color: var(--ink); font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85rem; }
-  .card-cta {
-    display: inline-flex;
+  .d-lbl { color: var(--muted); }
+  .d-right { display: inline-flex; align-items: center; gap: 6px; }
+  .d-val {
+    font-weight: 700;
+    color: var(--ink);
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.82rem;
+  }
+  .copy-btn {
+    background: #fff;
+    color: var(--primary-dark);
+    border: 1px solid #d9cdbd;
+    border-radius: 7px;
+    padding: 3px 9px;
+    font-size: 0.74rem;
+    font-weight: 700;
+    cursor: pointer;
+    font-family: inherit;
+  }
+  .copy-btn.copied { background: #1c6b42; color: #fff; border-color: #1c6b42; }
+
+  .cta {
+    display: flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
     width: 100%;
-    padding: 12px 16px;
-    border-radius: 10px;
+    padding: 12px 14px;
+    border-radius: 11px;
     font-weight: 700;
-    font-size: 0.96rem;
+    font-size: 0.94rem;
     text-decoration: none;
-    background: var(--maroon);
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform .1s ease, opacity .15s ease;
+  }
+  .cta:active { transform: scale(0.99); }
+  .cta-primary {
+    background: var(--primary);
     color: #fff;
-    transition: background .15s ease, transform .12s ease;
+    border: none;
   }
-  .card-cta:hover { background: var(--maroon-dark); transform: translateY(-1px); }
-  .card-cta.secondary {
+  .cta-outline {
     background: #fff;
-    color: var(--maroon-dark);
-    border: 2px solid var(--maroon);
+    color: var(--primary-dark);
+    border: 1.8px solid var(--primary);
   }
-  .card-cta.secondary:hover { background: #fdf4f5; }
+  .cta-outline.copied { background: #1c6b42; color: #fff; border-color: #1c6b42; }
+  .sub-link-wrap {
+    text-align: center;
+    margin-top: 8px;
+    font-size: 0.8rem;
+  }
+  .sub-link-wrap a { color: var(--primary); font-weight: 600; text-decoration: underline; }
 
-  .more-ways {
-    padding: 16px 0 54px;
-  }
-  .more-box {
-    background: #fff;
-    border: 1px solid #eadcc9;
-    border-radius: 16px;
-    padding: 24px;
-  }
-  .more-box h2 {
-    margin: 0 0 16px;
-    font-size: 1.2rem;
-    color: var(--maroon-dark);
+  .foot-card {
+    margin-top: 16px;
     text-align: center;
-  }
-  .more-grid {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 16px;
-  }
-  @media (max-width: 760px) {
-    .more-grid { grid-template-columns: 1fr; }
-  }
-  .more-item {
-    background: #fbf7f1;
-    border: 1px solid #efe4d6;
-    border-radius: 12px;
-    padding: 16px;
-  }
-  .more-item h3 {
-    margin: 0 0 6px;
-    font-size: 1rem;
-    color: var(--ink);
-  }
-  .more-item p {
-    margin: 0 0 10px;
-    font-size: 0.87rem;
+    font-size: 0.82rem;
     color: var(--muted);
+    padding: 14px 12px 6px;
+    border-top: 1px solid #e7dfd3;
   }
-  .inline-link {
-    color: var(--maroon);
-    font-weight: 700;
-    text-decoration: underline;
-    font-size: 0.88rem;
+  .foot-card a { color: var(--primary); font-weight: 600; text-decoration: none; }
+  .foot-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    margin-bottom: 10px;
   }
-  .receipt-note {
-    text-align: center;
-    margin-top: 20px;
-    font-size: 0.88rem;
-    color: var(--muted);
-  }
-  .receipt-note a { color: var(--maroon); font-weight: 600; }
+  .foot-fine { font-size: 0.76rem; color: #827870; margin: 0; }
 </style>
 </head>
 <body>
-<!-- Google Tag Manager (noscript) -->
-<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N8Q625CV" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<!-- End Google Tag Manager (noscript) -->
-
-<header class="site-header">
-  <div class="wrap header-inner">
-    <a href="../index.html" class="brand">
-      <img src="../images/site/a8004f_825e96394f1248d3a7f7010e8624063a.png" alt="The Traveling Chassidim" class="brand-logo" width="120" height="63">
-      <span class="brand-name">The Traveling Chassidim</span>
-    </a>
-    <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
-      <span></span><span></span><span></span>
-    </button>
-    <nav class="main-nav" id="mainNav">
-      <a href="../index.html">Home</a>
-      <a href="../about.html">About &amp; Mission</a>
-      <a href="../programs.html">Programs</a>
-      <a href="../events.html">Events &amp; News</a>
-      <a href="../book-online.html">Book a Shabbaton</a>
-      <a href="../contact.html">Contact</a>
-      <a href="../donate.html" class="nav-cta">Donate</a>
-    </nav>
-  </div>
-</header>
-
-<main id="top">
-
-<section class="give-hero">
-  <div class="wrap">
-    <p class="eyebrow">501(c)(3) Tax-Deductible Giving</p>
-    <h1>Ways to Give to The Traveling Chassidim</h1>
-    <p class="lead">Choose the giving platform that works best for you — from 100% fee-free giving on Zeffy to your Donor-Advised Fund (Matbia, OJC, or Pledger) or Zelle.</p>
-    <div class="ein-strip">
-      <span>Legal Name: <strong>The Traveling Chassidim Inc.</strong></span>
-      <span>EIN: <strong>83-2235036</strong></span>
-      <button type="button" class="copy-pill" data-copy="83-2235036">Copy EIN</button>
+  <header class="top-band">
+    <div class="top-inner">
+      <div class="logo-badge"><img src="../images/site/a8004f_825e96394f1248d3a7f7010e8624063a.png" alt="The Traveling Chassidim"></div>
+      <div class="eyebrow">501(c)(3) Tax-Deductible Giving</div>
+      <h1>Support The Traveling Chassidim</h1>
+      <p class="tagline">Help our volunteer families bring Shabbos of song, warmth, and Jewish unity to communities everywhere.</p>
+      <div class="ein-bar">
+        <span>The Traveling Chassidim Inc. &middot; EIN <strong>83-2235036</strong></span>
+        <button type="button" class="copy-btn" data-copy="83-2235036">Copy EIN</button>
+      </div>
     </div>
-  </div>
-</section>
+  </header>
 
-<section class="give-section">
-  <div class="wrap">
-    <div class="give-section-head">
-      <h2>Choose Your Giving Option</h2>
-      <p>Every gift helps our volunteer families bring Shabbos of song, warmth, and Jewish unity to communities across the country.</p>
-    </div>
-
-    <div class="give-grid">
-
-      <!-- 1. ZEFFY -->
-      <article class="give-card featured">
-        <div>
-          <div class="card-top">
-            <div class="card-title-wrap">
-              <div class="card-icon icon-zeffy" aria-hidden="true">Z</div>
+  <main class="stack-wrap">
+    <div class="stack">
+      
+        <article class="card featured">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#ede9fe;color:#5b21b6;">Z</div>
               <div>
-                <h3>Zeffy</h3>
-                <p class="sub">Credit Card, Apple Pay &amp; Bank (ACH)</p>
+                <h2>Zeffy</h2>
+                <p class="card-sub">Card, Apple Pay & Bank (ACH)</p>
               </div>
             </div>
             <span class="badge badge-gold">100% Fee-Free</span>
           </div>
-          <p class="card-desc">Give online with zero platform or processing fees — 100% of your donation goes directly to The Traveling Chassidim, with an instant tax receipt.</p>
-          <div class="detail-box">
-            <div class="detail-row">
-              <span class="detail-label">Organization</span>
-              <span class="detail-val">The Traveling Chassidim Inc.</span>
-            </div>
-            <div class="detail-row">
-              <span class="detail-label">Tax Receipt</span>
-              <span class="detail-val">Instant by email</span>
-            </div>
-          </div>
-        </div>
-        <a href="https://www.zeffy.com/en-US/peer-to-peer/plant-a-seed-watch-a-community-grow-tu-bshevat--5787" class="card-cta" target="_blank" rel="noopener">Give Fee-Free on Zeffy &rarr;</a>
-      </article>
-
-      <!-- 2. MATBIA -->
-      <article class="give-card">
-        <div>
-          <div class="card-top">
-            <div class="card-title-wrap">
-              <div class="card-icon icon-matbia" aria-hidden="true">M</div>
+          <p class="card-desc">100% of your donation goes straight to The Traveling Chassidim with zero processing fees and an instant tax receipt.</p>
+          
+          <a href="https://www.zeffy.com/en-US/peer-to-peer/plant-a-seed-watch-a-community-grow-tu-bshevat--5787" class="cta cta-primary" target="_blank" rel="noopener">Give Fee-Free on Zeffy &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#e0f2fe;color:#075985;">M</div>
               <div>
-                <h3>Matbia</h3>
-                <p class="sub">Matbia Card &amp; Tzedakah Account</p>
+                <h2>Matbia</h2>
+                <p class="card-sub">Matbia Card & Tzedakah Account</p>
               </div>
             </div>
-            <span class="badge badge-soft">Donor-Advised</span>
+            <span class="badge badge-soft">DAF</span>
           </div>
-          <p class="card-desc">Donate straight from your Matbia Tzedakah account online or via the Matbia app. Search for <strong>The Traveling Chassidim Inc.</strong> or enter our details below.</p>
-          <div class="detail-box">
-            <div class="detail-row">
-              <span class="detail-label">Matbia Account #</span>
-              <span>
-                <span class="detail-val">00124253525</span>
-                <button type="button" class="copy-pill" data-copy="00124253525" style="margin-left:6px;">Copy</button>
-              </span>
+          <p class="card-desc">Donate from your Matbia account online or in the app using our verified Matbia Account # or EIN.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Matbia Acct #</span>
+              <span class="d-right"><span class="d-val">00124253525</span><button type="button" class="copy-btn" data-copy="00124253525">Copy</button></span>
             </div>
-            <div class="detail-row">
-              <span class="detail-label">EIN / Tax ID</span>
-              <span>
-                <span class="detail-val">83-2235036</span>
-                <button type="button" class="copy-pill" data-copy="83-2235036" style="margin-left:6px;">Copy</button>
-              </span>
-            </div>
-          </div>
-        </div>
-        <a href="https://app.matbia.org/" class="card-cta secondary" target="_blank" rel="noopener">Donate via Matbia Portal &rarr;</a>
-      </article>
-
-      <!-- 3. OJC FUND -->
-      <article class="give-card">
-        <div>
-          <div class="card-top">
-            <div class="card-title-wrap">
-              <div class="card-icon icon-ojc" aria-hidden="true">OJC</div>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">83-2235036</span><button type="button" class="copy-btn" data-copy="83-2235036">Copy</button></span>
+            </div></div>
+          <a href="https://app.matbia.org/" class="cta cta-outline" target="_blank" rel="noopener">Open Matbia Portal &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#fef3c7;color:#92400e;">OJC</div>
               <div>
-                <h3>The OJC Fund</h3>
-                <p class="sub">OJC Donor Platform &amp; Certificates</p>
+                <h2>The OJC Fund</h2>
+                <p class="card-sub">OJC Donor Platform & Certificates</p>
               </div>
             </div>
-            <span class="badge badge-soft">Donor-Advised</span>
+            <span class="badge badge-soft">DAF</span>
           </div>
-          <p class="card-desc">Sign in to your OJC Fund donor account to recommend a grant or send an OJC certificate to <strong>Traveling Chassidim Inc.</strong></p>
-          <div class="detail-box">
-            <div class="detail-row">
-              <span class="detail-label">Listed Charity Name</span>
-              <span class="detail-val">Traveling Chassidim Inc.</span>
+          <p class="card-desc">Recommend a grant to Traveling Chassidim Inc. right inside your OJC Fund donor account.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Charity Name</span>
+              <span class="d-right"><span class="d-val">Traveling Chassidim Inc.</span></span>
             </div>
-            <div class="detail-row">
-              <span class="detail-label">EIN / Tax ID</span>
-              <span>
-                <span class="detail-val">83-2235036</span>
-                <button type="button" class="copy-pill" data-copy="83-2235036" style="margin-left:6px;">Copy</button>
-              </span>
-            </div>
-          </div>
-        </div>
-        <a href="https://ojcfund.org/" class="card-cta secondary" target="_blank" rel="noopener">Donate via OJC Fund &rarr;</a>
-      </article>
-
-      <!-- 4. PLEDGER -->
-      <article class="give-card">
-        <div>
-          <div class="card-top">
-            <div class="card-title-wrap">
-              <div class="card-icon icon-pledger" aria-hidden="true">P</div>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">83-2235036</span><button type="button" class="copy-btn" data-copy="83-2235036">Copy</button></span>
+            </div></div>
+          <a href="https://ojcfund.org/" class="cta cta-outline" target="_blank" rel="noopener">Open OJC Fund &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#dcfce7;color:#166534;">P</div>
               <div>
-                <h3>Pledger</h3>
-                <p class="sub">Pledger Charitable Fund &amp; Card</p>
+                <h2>Pledger</h2>
+                <p class="card-sub">Pledger Charitable Fund & Card</p>
               </div>
             </div>
-            <span class="badge badge-soft">Donor-Advised</span>
+            <span class="badge badge-soft">DAF</span>
           </div>
-          <p class="card-desc">Log in to your Pledger account to issue an online grant, recurring maaser gift, or certificate to <strong>The Traveling Chassidim Inc.</strong></p>
-          <div class="detail-box">
-            <div class="detail-row">
-              <span class="detail-label">Listed Charity Name</span>
-              <span class="detail-val">The Traveling Chassidim Inc.</span>
+          <p class="card-desc">Send an online Pledger grant, recurring maaser gift, or certificate to The Traveling Chassidim Inc.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Charity Name</span>
+              <span class="d-right"><span class="d-val">The Traveling Chassidim Inc.</span></span>
             </div>
-            <div class="detail-row">
-              <span class="detail-label">EIN / Tax ID</span>
-              <span>
-                <span class="detail-val">83-2235036</span>
-                <button type="button" class="copy-pill" data-copy="83-2235036" style="margin-left:6px;">Copy</button>
-              </span>
+            <div class="d-row">
+              <span class="d-lbl">EIN / Tax ID</span>
+              <span class="d-right"><span class="d-val">83-2235036</span><button type="button" class="copy-btn" data-copy="83-2235036">Copy</button></span>
+            </div></div>
+          <a href="https://www.pledgercharitable.org/" class="cta cta-outline" target="_blank" rel="noopener">Open Pledger Portal &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#f3e8ff;color:#6d28d9;">Z$</div>
+              <div>
+                <h2>Zelle</h2>
+                <p class="card-sub">Instant Bank Transfer</p>
+              </div>
             </div>
+            <span class="badge badge-soft">0% Fee</span>
           </div>
-        </div>
-        <a href="https://www.pledgercharitable.org/" class="card-cta secondary" target="_blank" rel="noopener">Donate via Pledger &rarr;</a>
-      </article>
-
+          <p class="card-desc">Send directly via Zelle — add your name & email in the memo for a tax receipt.</p>
+          <div class="details">
+            <div class="d-row">
+              <span class="d-lbl">Zelle Email</span>
+              <span class="d-right"><span class="d-val">travelingchassidim@gmail.com</span><button type="button" class="copy-btn" data-copy="travelingchassidim@gmail.com">Copy</button></span>
+            </div></div>
+          <button type="button" class="cta cta-outline copy-btn-lg" data-copy="travelingchassidim@gmail.com">Copy Zelle Email</button>
+        </article>
+        <article class="card">
+          <div class="card-head">
+            <div class="card-left">
+              <div class="icon" style="background:#f5efe6;color:#5c4d42;">✉</div>
+              <div>
+                <h2>Check by Mail</h2>
+                <p class="card-sub">Payable to The Traveling Chassidim Inc.</p>
+              </div>
+            </div>
+            <span class="badge badge-soft">Mail</span>
+          </div>
+          <p class="card-desc">Mail to 9 Wendover Ln, Suffern, NY 10901.</p>
+          
+          <button type="button" class="cta cta-outline copy-btn-lg" data-copy="The Traveling Chassidim Inc., 9 Wendover Ln, Suffern, NY 10901">Copy Mailing Address</button>
+        </article>
     </div>
-  </div>
-</section>
 
-<section class="more-ways">
-  <div class="wrap">
-    <div class="more-box">
-      <h2>Additional Ways to Give</h2>
-      <div class="more-grid">
-        <div class="more-item">
-          <h3>Zelle (0% Fee)</h3>
-          <p>Send directly via Zelle to <strong>travelingchassidim@gmail.com</strong> (include your name/email in the memo for a tax receipt).</p>
-          <button type="button" class="copy-pill" data-copy="travelingchassidim@gmail.com">Copy Zelle Email</button>
-        </div>
-        <div class="more-item">
-          <h3>Check by Mail</h3>
-          <p>Payable to <strong>The Traveling Chassidim Inc.</strong><br>9 Wendover Ln, Suffern, NY 10901</p>
-          <button type="button" class="copy-pill" data-copy="The Traveling Chassidim Inc., 9 Wendover Ln, Suffern, NY 10901">Copy Mailing Address</button>
-        </div>
-        <div class="more-item">
-          <h3>Credit Card or Airline Miles</h3>
-          <p>Prefer direct card checkout or donating unused airline miles &amp; credit card points?</p>
-          <a href="https://secure.cardknox.com/travelingchassidim" class="inline-link" target="_blank" rel="noopener">Direct Card Page</a>
-          &nbsp;&middot;&nbsp;
-          <a href="../donate.html#miles-points" class="inline-link">Donate Miles &amp; Points</a>
-        </div>
+    <div class="foot-card">
+      <div class="foot-links">
+        <a href="https://secure.cardknox.com/travelingchassidim" target="_blank" rel="noopener">Direct Card (Sola)</a>
+        <span>&middot;</span>
+        <a href="tel:+13479031496">(347) 903-1496</a>
+        <span>&middot;</span>
+        <a href="mailto:travelingchassidim@gmail.com?subject=Donation">travelingchassidim@gmail.com</a>
       </div>
-      <p class="receipt-note">
-        Need a tax receipt or help with a grant recommendation? Call <a href="tel:+13479031496">(347) 903-1496</a> or email <a href="mailto:travelingchassidim@gmail.com?subject=Donation%20Question">travelingchassidim@gmail.com</a>.
-      </p>
+      <p class="foot-fine">The Traveling Chassidim Inc. is a registered 501(c)(3) nonprofit (EIN 83-2235036). All donations are tax-deductible as allowed by law.</p>
     </div>
-  </div>
-</section>
+  </main>
 
-</main>
-
-<footer class="site-footer">
-  <div class="wrap footer-inner">
-    <div>
-      <div class="brand-name footer-brand">The Traveling Chassidim</div>
-      <p class="footer-ein">The Traveling Chassidim, Inc. is a 501(c)(3) nonprofit, EIN 83-2235036. Donations are tax-deductible as allowed by law.</p>
-      <p class="footer-affil">The Traveling Chassidim is part of the World Of Belz Institutions, under the guidance and leadership of the Rebbe of Belz in Jerusalem. Inspired by Project Inspire and the teachings of the late Rabbi Noach Weinberg of Aish HaTorah.</p>
-    </div>
-    <div class="footer-links">
-      <span class="footer-head">Explore</span>
-      <a href="../about.html">About &amp; Mission</a>
-      <a href="../programs.html">Programs</a>
-      <a href="../events.html">Events &amp; News</a>
-      <a href="../blog.html">Blog</a>
-      <a href="../videos.html">Where We&rsquo;ve Been</a>
-      <a href="../testimonials.html">Testimonials</a>
-      <a href="../news.html">Press Archive</a>
-      <a href="../faq.html">FAQ</a>
-    </div>
-    <div class="footer-links">
-      <span class="footer-head">Get involved</span>
-      <a href="../book-online.html">Book a Shabbaton</a>
-      <a href="../donate.html">Donate</a>
-      <a href="../ask-the-rabbi.html">Ask the Rabbi</a>
-      <a href="../tefillah-registry.html">Tefillah Registry</a>
-      <a href="https://chat.whatsapp.com/GwjTzIP49caCFEku43HVDD" target="_blank" rel="noopener">WhatsApp Community</a>
-      <a href="https://www.facebook.com/travelingchassidim" target="_blank" rel="noopener">Facebook</a>
-      <a href="https://www.instagram.com/travelingchassidim" target="_blank" rel="noopener">Instagram</a>
-    </div>
-    <div class="footer-links">
-      <span class="footer-head">Contact</span>
-      <a href="tel:+13479031496">(347) 903-1496</a>
-      <a href="mailto:travelingchassidim@gmail.com">travelingchassidim@gmail.com</a>
-      <span>9 Wendover Ln, Suffern, NY 10901</span>
-      <a href="../contact.html">Contact form</a>
-      <a href="../privacy.html">Privacy Policy</a>
-    </div>
-  </div>
-  <div class="wrap footer-partners">
-    <span class="footer-partner-label">Technology &amp; Impact Partner</span>
-    <a class="footer-partner-link" href="https://elevenlabs.io" target="_blank" rel="noopener noreferrer" aria-label="ElevenLabs">
-      <img src="../images/elevenlabs-logo-white.svg" alt="ElevenLabs" class="footer-partner-logo" width="147" height="19" loading="lazy">
-    </a>
-  </div>
-  <p class="wrap footer-copy">&copy; 2026 The Traveling Chassidim, Inc. &middot; 501(c)(3) nonprofit &middot; EIN 83-2235036 &middot; <a href="../privacy.html">Privacy Policy</a></p>
-</footer>
-
-<script src="../script.js"></script>
 <script>
-document.querySelectorAll('.copy-pill[data-copy]').forEach(function(btn) {
+document.querySelectorAll('[data-copy]').forEach(function(btn) {
   btn.addEventListener('click', function() {
     var val = btn.getAttribute('data-copy');
     var orig = btn.textContent;
-    function done() {
+    function ok() {
       btn.textContent = 'Copied ✓';
       btn.classList.add('copied');
-      setTimeout(function() {
-        btn.textContent = orig;
-        btn.classList.remove('copied');
-      }, 1800);
+      setTimeout(function() { btn.textContent = orig; btn.classList.remove('copied'); }, 1800);
     }
     if (navigator.clipboard && navigator.clipboard.writeText) {
-      navigator.clipboard.writeText(val).then(done).catch(function() {
-        var ta = document.createElement('textarea');
-        ta.value = val;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand('copy');
-        document.body.removeChild(ta);
-        done();
+      navigator.clipboard.writeText(val).then(ok).catch(function() {
+        var t = document.createElement('textarea'); t.value = val; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t); ok();
       });
     } else {
-      var ta = document.createElement('textarea');
-      ta.value = val;
-      document.body.appendChild(ta);
-      ta.select();
-      document.execCommand('copy');
-      document.body.removeChild(ta);
-      done();
+      var t = document.createElement('textarea'); t.value = val; document.body.appendChild(t); t.select(); document.execCommand('copy'); document.body.removeChild(t); ok();
     }
   });
 });
